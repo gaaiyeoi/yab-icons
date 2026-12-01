@@ -29,6 +29,31 @@ Click an icon to jump to its command.
 
 `90-charm-ground` isn't listed — it can't be changed this way, see [Notes](#notes).
 
+## Requirements
+
+Each one-liner is four shell commands chained with `;`. On macOS all four ship with the system — nothing to install:
+
+| Command | Path on macOS |
+|---------|---------------|
+| `killall` | `/usr/bin/killall` |
+| `sleep` | `/bin/sleep` |
+| `defaults` | `/usr/bin/defaults` |
+| `open` | `/usr/bin/open` |
+
+Check them:
+
+```sh
+command -v killall sleep defaults open
+```
+
+The steps are joined with `;`, so a missing command does not stop the rest — the one-liner just ends up doing the wrong thing:
+
+- no `killall` — Yab never quits, so `open -a Yab` only brings the running window forward and the icon stays as it was
+- no `defaults` — nothing is written to preferences, the icon stays as it was
+- no `open` — Yab stays quit until you launch it yourself
+
+`defaults` and `open` are macOS-only. On Linux or in a plain Windows shell these one-liners cannot work, and there is no package that provides them.
+
 ## What each command does
 
 Every command is identical except for the icon name at the end. It does four things in order:

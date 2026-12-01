@@ -29,6 +29,31 @@
 
 `90-charm-ground` 没放进来 —— 这个改不了，见 [说明](#说明)。
 
+## 前置依赖
+
+每条一行命令都由四个 shell 命令用 `;` 串起来。macOS 自带这四个，不用装：
+
+| 命令 | macOS 上的路径 |
+|------|-----------------|
+| `killall` | `/usr/bin/killall` |
+| `sleep` | `/bin/sleep` |
+| `defaults` | `/usr/bin/defaults` |
+| `open` | `/usr/bin/open` |
+
+检查一下：
+
+```sh
+command -v killall sleep defaults open
+```
+
+这四步是用 `;` 连的，缺了哪个都不会中断后面的步骤，结果是「跑完了但没换成」：
+
+- 没有 `killall` —— Yab 根本没退出，`open -a Yab` 只是把窗口切到前面，图标还是原来的
+- 没有 `defaults` —— 偏好没写进去，图标还是原来的
+- 没有 `open` —— Yab 停在那儿不启动，得自己手动打开
+
+`defaults` 和 `open` 是 macOS 专有的，Linux 和纯 Windows shell 里没有，也没有能装来替代的包。
+
 ## 命令里包含什么
 
 每条命令除了末尾的图标名不同，其余都一样，依次做四件事：
