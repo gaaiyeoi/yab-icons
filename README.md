@@ -11,13 +11,13 @@ Every command is identical except for the icon name at the end. It does four thi
 
 每条命令除了末尾的图标名不同，其余都一样，依次做四件事：
 
-- `killall yab` — quits Yab first, since icons are only read at launch
+- `killall yab` — quits Yab first, since icons are only read at launch<br>
   先把 Yab 关掉，图标只在启动时读一次
-- `defaults write ... appearance.appIcon.unlocked.<name> -bool true` — unlocks this icon; skip it and any un-unlocked icon gets reset to default
+- `defaults write ... appearance.appIcon.unlocked.<name> -bool true` — unlocks this icon; skip it and any un-unlocked icon gets reset to default<br>
   写这个图标的解锁位，不写的话没解锁的会被改回默认
-- `defaults write ... appearance.appIcon -string <name>` — selects the icon
+- `defaults write ... appearance.appIcon -string <name>` — selects the icon<br>
   写选中的图标
-- `open -a Yab` — relaunches Yab with the new icon applied
+- `open -a Yab` — relaunches Yab with the new icon applied<br>
   重新打开，图标就换了
 
 ## Icons
@@ -160,9 +160,9 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 ## Notes
 说明
 
-- `90-charm-ground` doesn't work: it reads `invite.charm.left`, `invite.charm.right`, and `invite.charm.apart`, which Yab resyncs on every launch. Without a real mutual best-friend pairing, it reverts to `original`.
+- `90-charm-ground` doesn't work: it reads `invite.charm.left`, `invite.charm.right`, and `invite.charm.apart`, which Yab resyncs on every launch. Without a real mutual best-friend pairing, it reverts to `original`.<br>
   `90-charm-ground` 用不了。它查的是 `invite.charm.left`、`invite.charm.right`、`invite.charm.apart`，这几个值每次启动都会被同步覆盖，没有真的互设 best friend 就会回到 `original`。
-- Only `~/Library/Preferences/dev.serafim.fast.plist` is touched — the app bundle itself isn't modified, so auto-updates aren't affected.
+- Only `~/Library/Preferences/dev.serafim.fast.plist` is touched — the app bundle itself isn't modified, so auto-updates aren't affected.<br>
   改的只有 `~/Library/Preferences/dev.serafim.fast.plist`，不碰 app 包，不影响自动更新。
 
 ## Reset
