@@ -86,7 +86,7 @@ Each icon is followed by the full command, then the minimal one. Hover a code bl
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.01-prismatic-frost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost
@@ -100,7 +100,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.02-liquid-mercury -bool true; defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury
@@ -114,7 +114,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.04-prism-spectral -bool true; defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral
@@ -128,7 +128,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.06-ember -bool true; defaults write dev.serafim.fast appearance.appIcon -string 06-ember; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 06-ember
@@ -142,7 +142,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 06-ember
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.07-flat -bool true; defaults write dev.serafim.fast appearance.appIcon -string 07-flat; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 07-flat
@@ -156,7 +156,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 07-flat
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.08-watercolor-glass -bool true; defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass
@@ -170,7 +170,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.11-wax-seal -bool true; defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal
@@ -184,7 +184,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.12-friendship-bracelet -bool true; defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracelet; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracelet
@@ -198,7 +198,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracele
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.13-golden-ticket -bool true; defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket
@@ -212,7 +212,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.14-yearbook -bool true; defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook
@@ -226,7 +226,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.15-arcade -bool true; defaults write dev.serafim.fast appearance.appIcon -string 15-arcade; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 15-arcade
@@ -240,7 +240,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 15-arcade
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.16-halloween-pumpkin -bool true; defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin
@@ -254,7 +254,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.17-halloween-ghost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost
@@ -268,7 +268,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.18-halloween-mummy -bool true; defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy
@@ -282,7 +282,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.19-halloween-witch -bool true; defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch
@@ -296,7 +296,7 @@ defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.20-first-edition -bool true; defaults write dev.serafim.fast appearance.appIcon -string 20-first-edition; open -a Yab
 ```
 
-Minimal — writes the setting only, restart Yab yourself:
+Minimal — restart Yab yourself:
 
 ```sh
 defaults write dev.serafim.fast appearance.appIcon -string 20-first-edition
