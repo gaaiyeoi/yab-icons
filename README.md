@@ -13,7 +13,7 @@ Yab 的图标除了四个默认的，其余都要拉朋友或发帖才给用。�
 
 ## 图标
 
-| 图标 | 命令 |
+| | 命令 |
 |---|---|
 | <img src="docs/icons/01-prismatic-frost.png" width="56"> | **Prismatic Frost**<br>`killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.01-prismatic-frost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost; open -a Yab` |
 | <img src="docs/icons/02-liquid-mercury.png" width="56"> | **Liquid Mercury**<br>`killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.02-liquid-mercury -bool true; defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury; open -a Yab` |
