@@ -14,22 +14,22 @@ for i in 01-prismatic-frost 02-liquid-mercury 04-prism-spectral 06-ember 07-flat
 
 | 图标 | 命令 |
 |---|---|
-| <img src="docs/icons/01-prismatic-frost.png" width="56"> | **Prismatic Frost**<br>`defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost` |
-| <img src="docs/icons/02-liquid-mercury.png" width="56"> | **Liquid Mercury**<br>`defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury` |
-| <img src="docs/icons/04-prism-spectral.png" width="56"> | **Prism Spectral**<br>`defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral` |
-| <img src="docs/icons/06-ember.png" width="56"> | **Ember**<br>`defaults write dev.serafim.fast appearance.appIcon -string 06-ember` |
-| <img src="docs/icons/07-flat.png" width="56"> | **Flat**<br>`defaults write dev.serafim.fast appearance.appIcon -string 07-flat` |
-| <img src="docs/icons/08-watercolor-glass.png" width="56"> | **Watercolor Glass**<br>`defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass` |
-| <img src="docs/icons/11-wax-seal.png" width="56"> | **Wax Seal**<br>`defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal` |
-| <img src="docs/icons/12-friendship-bracelet.png" width="56"> | **Friendship Bracelet**<br>`defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracelet` |
-| <img src="docs/icons/13-golden-ticket.png" width="56"> | **Golden Ticket**<br>`defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket` |
-| <img src="docs/icons/14-yearbook.png" width="56"> | **Yearbook**<br>`defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook` |
-| <img src="docs/icons/15-arcade.png" width="56"> | **Arcade**<br>`defaults write dev.serafim.fast appearance.appIcon -string 15-arcade` |
-| <img src="docs/icons/16-halloween-pumpkin.png" width="56"> | **Pumpkin**<br>`defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin` |
-| <img src="docs/icons/17-halloween-ghost.png" width="56"> | **Ghost**<br>`defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost` |
-| <img src="docs/icons/18-halloween-mummy.png" width="56"> | **Mummy**<br>`defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy` |
-| <img src="docs/icons/19-halloween-witch.png" width="56"> | **Witch**<br>`defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch` |
-| <img src="docs/icons/20-first-edition.png" width="56"> | **First Edition**<br>`defaults write dev.serafim.fast appearance.appIcon -string 20-first-edition` |
+| <img src="docs/icons/01-prismatic-frost.png" width="56"> | **Prismatic Frost**<br>`defaults write dev.serafim.fast appearance.appIcon 01-prismatic-frost` |
+| <img src="docs/icons/02-liquid-mercury.png" width="56"> | **Liquid Mercury**<br>`defaults write dev.serafim.fast appearance.appIcon 02-liquid-mercury` |
+| <img src="docs/icons/04-prism-spectral.png" width="56"> | **Prism Spectral**<br>`defaults write dev.serafim.fast appearance.appIcon 04-prism-spectral` |
+| <img src="docs/icons/06-ember.png" width="56"> | **Ember**<br>`defaults write dev.serafim.fast appearance.appIcon 06-ember` |
+| <img src="docs/icons/07-flat.png" width="56"> | **Flat**<br>`defaults write dev.serafim.fast appearance.appIcon 07-flat` |
+| <img src="docs/icons/08-watercolor-glass.png" width="56"> | **Watercolor Glass**<br>`defaults write dev.serafim.fast appearance.appIcon 08-watercolor-glass` |
+| <img src="docs/icons/11-wax-seal.png" width="56"> | **Wax Seal**<br>`defaults write dev.serafim.fast appearance.appIcon 11-wax-seal` |
+| <img src="docs/icons/12-friendship-bracelet.png" width="56"> | **Friendship Bracelet**<br>`defaults write dev.serafim.fast appearance.appIcon 12-friendship-bracelet` |
+| <img src="docs/icons/13-golden-ticket.png" width="56"> | **Golden Ticket**<br>`defaults write dev.serafim.fast appearance.appIcon 13-golden-ticket` |
+| <img src="docs/icons/14-yearbook.png" width="56"> | **Yearbook**<br>`defaults write dev.serafim.fast appearance.appIcon 14-yearbook` |
+| <img src="docs/icons/15-arcade.png" width="56"> | **Arcade**<br>`defaults write dev.serafim.fast appearance.appIcon 15-arcade` |
+| <img src="docs/icons/16-halloween-pumpkin.png" width="56"> | **Pumpkin**<br>`defaults write dev.serafim.fast appearance.appIcon 16-halloween-pumpkin` |
+| <img src="docs/icons/17-halloween-ghost.png" width="56"> | **Ghost**<br>`defaults write dev.serafim.fast appearance.appIcon 17-halloween-ghost` |
+| <img src="docs/icons/18-halloween-mummy.png" width="56"> | **Mummy**<br>`defaults write dev.serafim.fast appearance.appIcon 18-halloween-mummy` |
+| <img src="docs/icons/19-halloween-witch.png" width="56"> | **Witch**<br>`defaults write dev.serafim.fast appearance.appIcon 19-halloween-witch` |
+| <img src="docs/icons/20-first-edition.png" width="56"> | **First Edition**<br>`defaults write dev.serafim.fast appearance.appIcon 20-first-edition` |
 
 `90-charm-ground` 换不了，见下面。
 
@@ -48,7 +48,7 @@ for i in 01-prismatic-frost 02-liquid-mercury 04-prism-spectral 06-ember 07-flat
 ## 还原
 
 ```sh
-defaults write dev.serafim.fast appearance.appIcon -string original
+defaults write dev.serafim.fast appearance.appIcon original
 ```
 
 ## 备注
