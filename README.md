@@ -32,7 +32,9 @@ Yab 的外观设置里，除了四个默认图标，其余都要拉朋友或发�
 
 ## 说明
 
-命令里的 `appearance.appIcon.unlocked.<名字>` 是解锁开关。启动时先读它，为真就直接放行，朋友数、发帖收据、万圣节日期窗口都在它之后才判，所以 17 个图标一视同仁，都是一条命令。
+命令里的 `appearance.appIcon.unlocked.<名字>` 是解锁开关。启动时先读它，为真就直接放行，朋友数、发帖收据、万圣节日期窗口都在它之后才判，所以前面 16 个一视同仁，都是一条命令。
+
+`90-charm-ground` 是例外：它不看这个开关，看的是 `invite.charm.left` / `invite.charm.right` / `invite.charm.apart`。每次启动 app 会把 charm 状态同步回来（我这是 `apart=1`、`right` 被删掉），校验不过就打回 `original`。真要用它得和另一个人真的互设 best friend。
 
 图标只在启动时校验一次，运行中改值界面不会变，所以命令先把 Yab 杀掉再写再启动。
 
