@@ -1,17 +1,29 @@
-# Yab 换图标
+# Change Yab App Icon
 
-Yab 的图标除了四个默认的，其余都要拉朋友或发帖才给用。名字就存在偏好里，写进去重启即可。
+A collection of commands that change the Yab app icon on macOS — including icons that aren't unlocked by default.
 
-## 命令里包含什么
+更换 Yab 图标的命令集合，连默认没解锁的图标也能用这种方式强制开启。
 
-每条命令都一样，只是末尾的图标名不同，依次做四件事：
+## What each command does
+命令里包含什么
 
-- `killall yab` 先把 Yab 关掉，图标只在启动时读一次
-- `defaults write ... appearance.appIcon.unlocked.<名字> -bool true` 写这个图标的解锁位，不写的话没解锁的会被改回默认
-- `defaults write ... appearance.appIcon -string <名字>` 写选中的图标
-- `open -a Yab` 重新打开，图标就换了
+Every command is identical except for the icon name at the end. It does four things in order:
 
-## 图标
+每条命令除了末尾的图标名不同，其余都一样，依次做四件事：
+
+- `killall yab` — quits Yab first, since icons are only read at launch
+  先把 Yab 关掉，图标只在启动时读一次
+- `defaults write ... appearance.appIcon.unlocked.<name> -bool true` — unlocks this icon; skip it and any un-unlocked icon gets reset to default
+  写这个图标的解锁位，不写的话没解锁的会被改回默认
+- `defaults write ... appearance.appIcon -string <name>` — selects the icon
+  写选中的图标
+- `open -a Yab` — relaunches Yab with the new icon applied
+  重新打开，图标就换了
+
+## Icons
+图标
+
+Each icon is followed by its command. Hover the code block to reveal the copy button.
 
 每个图标下面跟着一条命令，代码块右上角悬停会出现复制按钮。
 
@@ -141,19 +153,28 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.20-first-edition -bool true; defaults write dev.serafim.fast appearance.appIcon -string 20-first-edition; open -a Yab
 ```
 
-`90-charm-ground` 换不了，见下面。
+`90-charm-ground` can't be changed this way — see **Notes** below.
 
-## 说明
+`90-charm-ground` 换不了，见下方「说明」。
 
-- `90-charm-ground` 用不了。它查的是 `invite.charm.left`、`invite.charm.right`、`invite.charm.apart`，这几个值每次启动都会被同步覆盖，没有真的互设 best friend 就会回到 `original`。
-- 改的只有 `~/Library/Preferences/dev.serafim.fast.plist`，不碰 app 包，不影响自动更新。
+## Notes
+说明
 
-## 还原
+- `90-charm-ground` doesn't work: it reads `invite.charm.left`, `invite.charm.right`, and `invite.charm.apart`, which Yab resyncs on every launch. Without a real mutual best-friend pairing, it reverts to `original`.
+  `90-charm-ground` 用不了。它查的是 `invite.charm.left`、`invite.charm.right`、`invite.charm.apart`，这几个值每次启动都会被同步覆盖，没有真的互设 best friend 就会回到 `original`。
+- Only `~/Library/Preferences/dev.serafim.fast.plist` is touched — the app bundle itself isn't modified, so auto-updates aren't affected.
+  改的只有 `~/Library/Preferences/dev.serafim.fast.plist`，不碰 app 包，不影响自动更新。
+
+## Reset
+还原
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon -string original; open -a Yab
 ```
 
-## 备注
+## Credits
+备注
+
+Icons extracted from `/Applications/yab.app/Contents/Resources/AppIcons/*.icns`, tested on version 0.51.0.
 
 图片从 `/Applications/yab.app/Contents/Resources/AppIcons/*.icns` 导出，测试版本 0.51.0。
