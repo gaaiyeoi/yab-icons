@@ -27,6 +27,8 @@ Click an icon to jump to its command.
   <a href="#first-edition" title="First Edition"><img src="docs/icons/20-first-edition.png" width="44" alt="First Edition"></a>
 </p>
 
+`90-charm-ground` isn't listed — it can't be changed this way, see [Notes](#notes).
+
 ## What each command does
 
 Every command is identical except for the icon name at the end. It does four things in order:

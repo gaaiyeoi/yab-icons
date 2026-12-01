@@ -27,6 +27,8 @@
   <a href="#first-edition" title="First Edition"><img src="docs/icons/20-first-edition.png" width="44" alt="First Edition"></a>
 </p>
 
+`90-charm-ground` 没放进来 —— 这个改不了，见 [说明](#说明)。
+
 ## 命令里包含什么
 
 每条命令除了末尾的图标名不同，其余都一样，依次做四件事：
