@@ -3,8 +3,10 @@
 Yab 的图标要拉朋友或发帖才给用，但名字就存在偏好里。把下面这条命令里的 `ICON` 换成表里任意一个，粘进终端回车即可，Yab 会自己退出再启动。
 
 ```sh
-ICON=12-friendship-bracelet; osascript -e 'quit app "Yab"'; sleep 1; defaults write dev.serafim.fast invite.joined -int 20; defaults write dev.serafim.fast appearance.appIcon -string $ICON; open -a Yab
+ICON=12-friendship-bracelet; osascript -e 'quit app "Yab"'; sleep 1; defaults write dev.serafim.fast invite.joined -int 20; defaults write dev.serafim.fast "appearance.appIcon.unlocked.$ICON" -bool true; defaults write dev.serafim.fast appearance.appIcon -string $ICON; open -a Yab
 ```
+
+17 个全都能换，包括下面那张「本来换不掉的」。
 
 ## 能换的
 
@@ -19,7 +21,7 @@ ICON=12-friendship-bracelet; osascript -e 'quit app "Yab"'; sleep 1; defaults wr
 | <img src="docs/icons/13-golden-ticket.png" width="48">       | `13-golden-ticket`  Golden Ticket     | ≥ 7 |
 | <img src="docs/icons/14-yearbook.png" width="48">            | `14-yearbook`  Yearbook               | ≥ 10 |
 
-## 换不掉的
+## 本来换不掉的
 
 |     | 图标                  | 原因 |
 | --- | --------------------- | ---- |
@@ -33,12 +35,15 @@ ICON=12-friendship-bracelet; osascript -e 'quit app "Yab"'; sleep 1; defaults wr
 | <img src="docs/icons/20-first-edition.png" width="48">     | `20-first-edition`  First Edition   | 早期用户专属，入口已过 |
 | <img src="docs/icons/90-charm-ground.png" width="48">      | `90-charm-ground`  Charm            | 要和另一人互设 best friend |
 
-前三条的依据是二进制里的 `One of three, for a post on X.` 和 `api/invites/post`，枚举下标没在汇编里对死。万圣节四条走 `halloweenAvailable(at:)` 的日期窗口。
+这九个正常途径是走不通的，但启动时的判定第一句就是读 `appearance.appIcon.unlocked.<名字>`，命中就直接放行，上面的命令里那行 `-bool true` 就是干这个的。
+
+前三条的依据是二进制里的 `One of three, for a post on X.` 和 `api/invites/post`。万圣节四条走 `halloweenAvailable(at:)` 的日期窗口。
 
 ## 说明
 
 - 只在启动时校验，运行中改值界面不会变。
 - `invite.joined` 启动后会被同步回真实值（我这是 0），所以不能直接双击图标开，要用上面的命令，每次冷启动重跑一遍。
+- 解锁标记写在 `appearance.appIcon.unlocked.<名字>`，实测重启不会被清掉，写一次就一直有效。
 - 不改包不重签名，只动 `~/Library/Preferences/dev.serafim.fast.plist`，不影响自动更新。
 - 图片从 `/Applications/yab.app/Contents/Resources/AppIcons/*.icns` 导出，测试版本 0.51.0。
 
