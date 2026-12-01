@@ -21,11 +21,15 @@ Yab 的图标除了四个默认的，其余都要拉朋友或发帖才给用。�
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.01-prismatic-frost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/02-liquid-mercury.png" width="120"><br><strong>Liquid Mercury</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.02-liquid-mercury -bool true; defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/04-prism-spectral.png" width="120"><br><strong>Prism Spectral</strong></p>
 
@@ -33,11 +37,15 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.04-prism-spectral -bool true; defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/06-ember.png" width="120"><br><strong>Ember</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.06-ember -bool true; defaults write dev.serafim.fast appearance.appIcon -string 06-ember; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/07-flat.png" width="120"><br><strong>Flat</strong></p>
 
@@ -45,11 +53,15 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.07-flat -bool true; defaults write dev.serafim.fast appearance.appIcon -string 07-flat; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/08-watercolor-glass.png" width="120"><br><strong>Watercolor Glass</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.08-watercolor-glass -bool true; defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/11-wax-seal.png" width="120"><br><strong>Wax Seal</strong></p>
 
@@ -57,11 +69,15 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.11-wax-seal -bool true; defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/12-friendship-bracelet.png" width="120"><br><strong>Friendship Bracelet</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.12-friendship-bracelet -bool true; defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracelet; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/13-golden-ticket.png" width="120"><br><strong>Golden Ticket</strong></p>
 
@@ -69,11 +85,15 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.13-golden-ticket -bool true; defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/14-yearbook.png" width="120"><br><strong>Yearbook</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.14-yearbook -bool true; defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/15-arcade.png" width="120"><br><strong>Arcade</strong></p>
 
@@ -81,11 +101,15 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.15-arcade -bool true; defaults write dev.serafim.fast appearance.appIcon -string 15-arcade; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/16-halloween-pumpkin.png" width="120"><br><strong>Pumpkin</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.16-halloween-pumpkin -bool true; defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/17-halloween-ghost.png" width="120"><br><strong>Ghost</strong></p>
 
@@ -93,17 +117,23 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.17-halloween-ghost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/18-halloween-mummy.png" width="120"><br><strong>Mummy</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.18-halloween-mummy -bool true; defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy; open -a Yab
 ```
 
+---
+
 <p align="center"><img src="docs/icons/19-halloween-witch.png" width="120"><br><strong>Witch</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.19-halloween-witch -bool true; defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch; open -a Yab
 ```
+
+---
 
 <p align="center"><img src="docs/icons/20-first-edition.png" width="120"><br><strong>First Edition</strong></p>
 
