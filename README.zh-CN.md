@@ -63,14 +63,33 @@ command -v killall sleep defaults open
 - `defaults write ... appearance.appIcon -string <名字>` — 写选中的图标
 - `open -a Yab` — 重新打开，图标就换了
 
+## 简版命令
+
+每个图标下面还附一条最小版 `defaults write`，和 Arc 换图标的写法一样，只依赖 `defaults`：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string <名字>
+```
+
+它只写偏好，所以：
+
+- 不关也不开 Yab —— 自己退出再重新打开，否则图标不会变
+- 不解锁图标 —— 从没解锁过的图标会在下次启动时被改回 `original`，第一次要先用完整版跑一遍
+
 ## 图标
 
-每个图标下面跟着一条命令，代码块右上角悬停会出现复制按钮。
+每个图标下面先是完整命令，再是简版命令；代码块右上角悬停会出现复制按钮。
 
 <p align="center"><a id="prismatic-frost"></a><img src="docs/icons/01-prismatic-frost.png" width="120"><br><strong>Prismatic Frost</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.01-prismatic-frost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 01-prismatic-frost
 ```
 
 ---
@@ -81,12 +100,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.02-liquid-mercury -bool true; defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 02-liquid-mercury
+```
+
 ---
 
 <p align="center"><a id="prism-spectral"></a><img src="docs/icons/04-prism-spectral.png" width="120"><br><strong>Prism Spectral</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.04-prism-spectral -bool true; defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 04-prism-spectral
 ```
 
 ---
@@ -97,12 +128,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.06-ember -bool true; defaults write dev.serafim.fast appearance.appIcon -string 06-ember; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 06-ember
+```
+
 ---
 
 <p align="center"><a id="flat"></a><img src="docs/icons/07-flat.png" width="120"><br><strong>Flat</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.07-flat -bool true; defaults write dev.serafim.fast appearance.appIcon -string 07-flat; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 07-flat
 ```
 
 ---
@@ -113,12 +156,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.08-watercolor-glass -bool true; defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 08-watercolor-glass
+```
+
 ---
 
 <p align="center"><a id="wax-seal"></a><img src="docs/icons/11-wax-seal.png" width="120"><br><strong>Wax Seal</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.11-wax-seal -bool true; defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 11-wax-seal
 ```
 
 ---
@@ -129,12 +184,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.12-friendship-bracelet -bool true; defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracelet; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 12-friendship-bracelet
+```
+
 ---
 
 <p align="center"><a id="golden-ticket"></a><img src="docs/icons/13-golden-ticket.png" width="120"><br><strong>Golden Ticket</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.13-golden-ticket -bool true; defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 13-golden-ticket
 ```
 
 ---
@@ -145,12 +212,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.14-yearbook -bool true; defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 14-yearbook
+```
+
 ---
 
 <p align="center"><a id="arcade"></a><img src="docs/icons/15-arcade.png" width="120"><br><strong>Arcade</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.15-arcade -bool true; defaults write dev.serafim.fast appearance.appIcon -string 15-arcade; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 15-arcade
 ```
 
 ---
@@ -161,12 +240,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.16-halloween-pumpkin -bool true; defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 16-halloween-pumpkin
+```
+
 ---
 
 <p align="center"><a id="halloween-ghost"></a><img src="docs/icons/17-halloween-ghost.png" width="120"><br><strong>Ghost</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.17-halloween-ghost -bool true; defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 17-halloween-ghost
 ```
 
 ---
@@ -177,6 +268,12 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.18-halloween-mummy -bool true; defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 18-halloween-mummy
+```
+
 ---
 
 <p align="center"><a id="halloween-witch"></a><img src="docs/icons/19-halloween-witch.png" width="120"><br><strong>Witch</strong></p>
@@ -185,12 +282,24 @@ killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocke
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.19-halloween-witch -bool true; defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch; open -a Yab
 ```
 
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 19-halloween-witch
+```
+
 ---
 
 <p align="center"><a id="first-edition"></a><img src="docs/icons/20-first-edition.png" width="120"><br><strong>First Edition</strong></p>
 
 ```sh
 killall yab; sleep 1; defaults write dev.serafim.fast appearance.appIcon.unlocked.20-first-edition -bool true; defaults write dev.serafim.fast appearance.appIcon -string 20-first-edition; open -a Yab
+```
+
+简版 —— 只写偏好，自己重开 Yab：
+
+```sh
+defaults write dev.serafim.fast appearance.appIcon -string 20-first-edition
 ```
 
 `90-charm-ground` 换不了，见下方「说明」。
